@@ -1,0 +1,37 @@
+@import "tailwindcss";
+
+*{
+  --primary:"#647488",
+  --secondary:"#ffc727",
+  --dark:"#111111",
+}
+
+@layer utilities{
+  .inputField{
+    @apply px-5 py-1 mb-4 border-b-2 border-gray-300
+    ring-0 focus:ring-0 focus:outline-none
+  }
+}
+.splash-out {
+  animation: fadeOut 0.5s ease-out forwards;
+}
+
+@keyframes fadeOut {
+  to {
+    opacity: 0;
+    visibility: hidden;
+  }
+}
+/* Tailwind-like classes (you can extend in tailwind.config.js) */
+.primary{ color: #F4B400; }
+.secondary{ color: #0F9D58; }
+.dark { background-color: #1E1E1E; }
+.accent-hover:hover { background-color: #00BFFF; color: white; }
+.container{
+  padding: 2rem;
+  align-items: center;
+}
+.dark{
+  background: black;
+  color: white;
+}
